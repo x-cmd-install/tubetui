@@ -14,11 +14,11 @@ x install tubetui
 
 ## 代码洞察
 
-合计: **21,619** 行代码（覆盖前 5 种语言、共 **32** 个文件）。
+合计: **21,966** 行代码（覆盖前 5 种语言、共 **46** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 21,021 | 235 | 1,407 | 26 |
+| Rust | 21,368 | 239 | 1,428 | 40 |
 | Html | 342 | 0 | 7 | 1 |
 | Sh | 140 | 11 | 10 | 1 |
 | Toml | 64 | 4 | 6 | 3 |
@@ -32,38 +32,38 @@ x install tubetui
 
 ## 发布
 
-- **最新版本**: `v0.13.7` (2026-12-13)
-- **最近提交**: 2026-12-13
+- **最新版本**: `v0.13.10` (2026-12-15)
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 108 · **Fork**: 10 · **开放 issue**: 36 · **贡献者**: 5
+- **Star**: 110 · **Fork**: 10 · **开放 issue**: 36 · **贡献者**: 5
 
 ## 累计统计
 
-- **发布数**: 42 · **已合并 PR**: 6 · **开放 PR**: 4 · **已关闭 issue**: 35 · **开放 issue**: 1 · **提交数**: 164
+- **发布数**: 45 · **已合并 PR**: 10 · **开放 PR**: 1 · **已关闭 issue**: 35 · **开放 issue**: 1 · **提交数**: 182
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 17 | 4 | 4 | 26 | 1 | 63 |
-| last60d | 2026-10-15 | 29 | 6 | 4 | 35 | 1 | 104 |
-| 90d | 2026-09-15 | 42 | 6 | 4 | 35 | 1 | 155 |
-| last180d | 2026-06-17 | 42 | 6 | 4 | 35 | 1 | 155 |
-| 360d | 2025-12-19 | 42 | 6 | 4 | 35 | 1 | 155 |
-| last720d | 2024-12-24 | 42 | 6 | 4 | 35 | 1 | 164 |
+| 30d | 2026-11-15 | 20 | 7 | 1 | 26 | 1 | 77 |
+| last60d | 2026-10-16 | 31 | 10 | 1 | 34 | 1 | 118 |
+| 90d | 2026-09-16 | 45 | 10 | 1 | 35 | 1 | 169 |
+| last180d | 2026-06-18 | 45 | 10 | 1 | 35 | 1 | 169 |
+| 360d | 2025-12-20 | 45 | 10 | 1 | 35 | 1 | 169 |
+| last720d | 2024-12-25 | 45 | 10 | 1 | 35 | 1 | 182 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [tubetui-aarch64-macos.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.7/tubetui-aarch64-macos.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
-| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.7/tubetui-x86_64-linux.tar.gz) | 3.7 MiB | `native/linux/x64` |
-| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.13.7/tubetui-x86_64-windows-setup.exe) | 4.1 MiB | `native/win/x64` |
-| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.13.7/tubetui-x86_64-windows.zip) | 3.1 MiB | `native/win/x64` |
-| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.13.7/tubetui_amd64.deb) | 2.5 MiB | `runtime/deb/amd64` |
+| [tubetui-aarch64-macos.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui-aarch64-macos.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
+| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui-x86_64-linux.tar.gz) | 3.7 MiB | `native/linux/x64` |
+| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui-x86_64-windows-setup.exe) | 4.1 MiB | `native/win/x64` |
+| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui-x86_64-windows.zip) | 3.1 MiB | `native/win/x64` |
+| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui_amd64.deb) | 2.5 MiB | `runtime/deb/amd64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ tubetui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T16:20:34Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:46:37Z._
