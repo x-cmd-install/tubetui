@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3899460,
       "digest": "sha256:c64cd07f249c3a81263e56842bdc4cc7f7f41465a541cc79fc3fa8c35bcae3cf",
-      "download_count": 4,
+      "download_count": 24,
       "created_at": "2026-12-15T10:56:47Z",
       "updated_at": "2026-12-15T10:56:48Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui-x86_64-linux.tar.gz"
@@ -219,5 +219,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/polblancoo/tubetui/tarball/v0.13.10",
   "zipball_url": "https://api.github.com/repos/polblancoo/tubetui/zipball/v0.13.10",
-  "body": "## What's new in 0.13.10\n\n- **No leftover text with some scripts**: channel and video names in Devanagari, Khmer, Burmese and similar scripts no longer leave pieces of text behind when the screen changes. Terminals such as kitty and the width tables disagree on how wide those letter clusters are, so tubetui now draws only the base letter of each cluster (the combining marks are dropped).\n"
+  "body": "## What's new in 0.13.10\n\n- **No leftover text with some scripts**: channel and video names in Devanagari, Khmer, Burmese and similar scripts no longer leave pieces of text behind when the screen changes. Terminals such as kitty and the width tables disagree on how wide those letter clusters are, so tubetui now draws only the base letter of each cluster (the combining marks are dropped).\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/polblancoo/tubetui/releases/483073444/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
