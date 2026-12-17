@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3308284,
       "digest": "sha256:58de7a2c6d2da4cea7ae24a4301d10ba019f53752cd736f081de255527ca463c",
-      "download_count": 0,
+      "download_count": 4,
       "created_at": "2026-12-15T11:05:54Z",
       "updated_at": "2026-12-15T11:05:55Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui-aarch64-macos.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3899460,
       "digest": "sha256:c64cd07f249c3a81263e56842bdc4cc7f7f41465a541cc79fc3fa8c35bcae3cf",
-      "download_count": 24,
+      "download_count": 34,
       "created_at": "2026-12-15T10:56:47Z",
       "updated_at": "2026-12-15T10:56:48Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui-x86_64-linux.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4318028,
       "digest": "sha256:a6872f1842f7ee897a9f76be559891a432dc6108409f11ddacde96605b50aaf2",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T10:57:22Z",
       "updated_at": "2026-12-15T10:57:23Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui-x86_64-windows-setup.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3274801,
       "digest": "sha256:15067e3fedf0067856fd1b5fe0c045171cfc0699845fdfcf9af8daf6c85b25d6",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-15T10:57:22Z",
       "updated_at": "2026-12-15T10:57:23Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui-x86_64-windows.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2626556,
       "digest": "sha256:1e0eddca118486c84166751e668f3cc416a73b31b9b2856b2a7b8f3cdbd08836",
-      "download_count": 3,
+      "download_count": 7,
       "created_at": "2026-12-15T10:56:47Z",
       "updated_at": "2026-12-15T10:56:48Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.10/tubetui_amd64.deb"
