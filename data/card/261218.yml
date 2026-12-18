@@ -1,0 +1,132 @@
+about:
+  description: "YouTube and your local videos & music in the terminal (Rust + ratatui + mpv): tabs, video embedded in kitty, subscriptions, playlists, history with resume, downloads, SponsorBlock, chapters, comments, browser login."
+  license: AGPL-3.0
+  homepage: https://polblancoo.github.io/tubetui/
+  head: 5b02ab8
+  archived: false
+  latestVersion: "v0.13.12"
+  latestRelease: "v0.13.12"
+  latestPrerelease: ""
+  collectedAt: 2026-12-18T06:26:48Z
+timeline:
+  created: 2026-10-09
+  lastCommit: 2026-12-17
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
+  lastPrerelease: 
+popularity:
+  star: 115
+  watcher: 1
+  fork: 12
+  release: 47
+  contributor: 5
+  pullRequest: 14
+  issue: 38
+language:
+  Rust: 1030630
+  Shell: 5766
+  Inno Setup: 3175
+totalBytes: 1039571
+recent:
+  last30d:
+    since: 2026-11-18
+    release: 22
+    mergedPR: 8
+    openPR: 1
+    closedIssue: 27
+    openIssue: 1
+    commit: 82
+  last60d:
+    since: 2026-10-19
+    release: 33
+    mergedPR: 11
+    openPR: 1
+    closedIssue: 36
+    openIssue: 1
+    commit: 123
+  last90d:
+    since: 2026-09-19
+    release: 47
+    mergedPR: 11
+    openPR: 1
+    closedIssue: 37
+    openIssue: 1
+    commit: 174
+  last180d:
+    since: 2026-06-21
+    release: 47
+    mergedPR: 11
+    openPR: 1
+    closedIssue: 37
+    openIssue: 1
+    commit: 174
+  last360d:
+    since: 2025-12-23
+    release: 47
+    mergedPR: 11
+    openPR: 1
+    closedIssue: 37
+    openIssue: 1
+    commit: 174
+  last720d:
+    since: 2024-12-28
+    release: 47
+    mergedPR: 11
+    openPR: 1
+    closedIssue: 37
+    openIssue: 1
+    commit: 187
+total:
+  release: 47
+  mergedPR: 11
+  openPR: 1
+  closedIssue: 37
+  openIssue: 1
+  commit: 187
+---
+path: /home/runner/.x-repo/github.com/polblancoo/tubetui
+collectedAt: 2026-12-18T06:26:50Z
+loc:
+  Rust:
+    code: 21379
+    comments: 240
+    blanks: 1432
+    files: 42
+  Html:
+    code: 342
+    comments: 0
+    blanks: 7
+    files: 1
+  Sh:
+    code: 140
+    comments: 11
+    blanks: 10
+    files: 1
+  Toml:
+    code: 64
+    comments: 4
+    blanks: 6
+    files: 3
+  Json:
+    code: 46
+    comments: 0
+    blanks: 0
+    files: 1
+  Svg:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 771
+    blanks: 206
+    files: 7
+total:
+  code: 22103
+  comments: 2300
+  blanks: 1687
+  files: 56
+---
+
+---
