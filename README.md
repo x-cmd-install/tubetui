@@ -14,11 +14,11 @@ x install tubetui
 
 ## Code insight
 
-Total: **21,977** lines of code across **48** files in the top 5 languages.
+Total: **21,982** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 21,379 | 240 | 1,432 | 42 |
+| Rust | 21,384 | 240 | 1,433 | 43 |
 | Html | 342 | 0 | 7 | 1 |
 | Sh | 140 | 11 | 10 | 1 |
 | Toml | 64 | 4 | 6 | 3 |
@@ -33,27 +33,27 @@ Total: **21,977** lines of code across **48** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.12` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 115 · **Forks**: 12 · **Open issues**: 38 · **Contributors**: 5
+- **Stars**: 116 · **Forks**: 12 · **Open issues**: 42 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 11 · **Open PRs**: 1 · **Closed issues**: 37 · **Open issues**: 1 · **Commits**: 187
+- **Releases**: 47 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 37 · **Open issues**: 5 · **Commits**: 188
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 22 | 8 | 1 | 27 | 1 | 82 |
-| last60d | 2026-10-19 | 33 | 11 | 1 | 36 | 1 | 123 |
-| 90d | 2026-09-19 | 47 | 11 | 1 | 37 | 1 | 174 |
-| last180d | 2026-06-21 | 47 | 11 | 1 | 37 | 1 | 174 |
-| 360d | 2025-12-23 | 47 | 11 | 1 | 37 | 1 | 174 |
-| last720d | 2024-12-28 | 47 | 11 | 1 | 37 | 1 | 187 |
+| 30d | 2026-11-19 | 22 | 9 | 0 | 27 | 5 | 83 |
+| last60d | 2026-10-20 | 32 | 12 | 0 | 36 | 5 | 124 |
+| 90d | 2026-09-20 | 47 | 12 | 0 | 37 | 5 | 175 |
+| last180d | 2026-06-22 | 47 | 12 | 0 | 37 | 5 | 175 |
+| 360d | 2025-12-24 | 47 | 12 | 0 | 37 | 5 | 175 |
+| last720d | 2024-12-29 | 47 | 12 | 0 | 37 | 5 | 188 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for tubetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:26:57Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:56:51Z._
