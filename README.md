@@ -14,11 +14,11 @@ x install tubetui
 
 ## Code insight
 
-Total: **21,982** lines of code across **49** files in the top 5 languages.
+Total: **22,307** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 21,384 | 240 | 1,433 | 43 |
+| Rust | 21,709 | 256 | 1,480 | 43 |
 | Html | 342 | 0 | 7 | 1 |
 | Sh | 140 | 11 | 10 | 1 |
 | Toml | 64 | 4 | 6 | 3 |
@@ -32,38 +32,38 @@ Total: **21,982** lines of code across **49** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.13.12` (2026-12-17)
-- **Last commit**: 2026-12-18
+- **Latest**: `v0.13.16` (2026-12-19)
+- **Last commit**: 2026-12-19
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 116 · **Forks**: 12 · **Open issues**: 42 · **Contributors**: 5
+- **Stars**: 117 · **Forks**: 12 · **Open issues**: 43 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 37 · **Open issues**: 5 · **Commits**: 188
+- **Releases**: 51 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 41 · **Open issues**: 2 · **Commits**: 196
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 22 | 9 | 0 | 27 | 5 | 83 |
-| last60d | 2026-10-20 | 32 | 12 | 0 | 36 | 5 | 124 |
-| 90d | 2026-09-20 | 47 | 12 | 0 | 37 | 5 | 175 |
-| last180d | 2026-06-22 | 47 | 12 | 0 | 37 | 5 | 175 |
-| 360d | 2025-12-24 | 47 | 12 | 0 | 37 | 5 | 175 |
-| last720d | 2024-12-29 | 47 | 12 | 0 | 37 | 5 | 188 |
+| 30d | 2026-11-20 | 26 | 9 | 0 | 31 | 2 | 91 |
+| last60d | 2026-10-21 | 36 | 12 | 0 | 40 | 2 | 119 |
+| 90d | 2026-09-21 | 51 | 12 | 0 | 41 | 2 | 183 |
+| last180d | 2026-06-23 | 51 | 12 | 0 | 41 | 2 | 183 |
+| 360d | 2025-12-25 | 51 | 12 | 0 | 41 | 2 | 183 |
+| last720d | 2024-12-30 | 51 | 12 | 0 | 41 | 2 | 196 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [tubetui-aarch64-macos.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.12/tubetui-aarch64-macos.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
-| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.12/tubetui-x86_64-linux.tar.gz) | 3.8 MiB | `native/linux/x64` |
-| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.13.12/tubetui-x86_64-windows-setup.exe) | 4.1 MiB | `native/win/x64` |
-| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.13.12/tubetui-x86_64-windows.zip) | 3.1 MiB | `native/win/x64` |
-| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.13.12/tubetui_amd64.deb) | 2.5 MiB | `runtime/deb/amd64` |
+| [tubetui-aarch64-macos.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-aarch64-macos.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
+| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-x86_64-linux.tar.gz) | 3.8 MiB | `native/linux/x64` |
+| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-x86_64-windows-setup.exe) | 4.1 MiB | `native/win/x64` |
+| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-x86_64-windows.zip) | 3.1 MiB | `native/win/x64` |
+| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui_amd64.deb) | 2.5 MiB | `runtime/deb/amd64` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for tubetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:56:51Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:01:54Z._
