@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3972055,
       "digest": "sha256:f64b8bd717568d1a7e4c8940feab79aa884ced585157d72867a3f5793970d4fd",
-      "download_count": 21,
+      "download_count": 36,
       "created_at": "2026-12-19T14:49:38Z",
       "updated_at": "2026-12-19T14:49:39Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-x86_64-linux.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4333877,
       "digest": "sha256:69f4afe32c3389ae18a8877a6ec17a7caf03bf2d6eb7f1d6252fcce88fcfffe4",
-      "download_count": 1,
+      "download_count": 6,
       "created_at": "2026-12-19T14:51:05Z",
       "updated_at": "2026-12-19T14:51:06Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-x86_64-windows-setup.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3295990,
       "digest": "sha256:41e5b40a230d9f2591664b1e77357c9a28ba0bdf5eaec24f42c7e88e8f6cdd9c",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-19T14:51:05Z",
       "updated_at": "2026-12-19T14:51:06Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-x86_64-windows.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2665008,
       "digest": "sha256:3bb2d446f917ed8bf1b75cb98f6d7ea512550aa1cbabcc0ebc9b420fb4370b0c",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-19T14:49:38Z",
       "updated_at": "2026-12-19T14:49:39Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui_amd64.deb"
