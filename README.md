@@ -38,22 +38,22 @@ Total: **22,307** lines of code across **49** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 117 · **Forks**: 12 · **Open issues**: 43 · **Contributors**: 5
+- **Stars**: 118 · **Forks**: 12 · **Open issues**: 44 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 41 · **Open issues**: 2 · **Commits**: 196
+- **Releases**: 51 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 41 · **Open issues**: 3 · **Commits**: 196
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 26 | 9 | 0 | 31 | 2 | 91 |
-| last60d | 2026-10-21 | 36 | 12 | 0 | 40 | 2 | 119 |
-| 90d | 2026-09-21 | 51 | 12 | 0 | 41 | 2 | 183 |
-| last180d | 2026-06-23 | 51 | 12 | 0 | 41 | 2 | 183 |
-| 360d | 2025-12-25 | 51 | 12 | 0 | 41 | 2 | 183 |
-| last720d | 2024-12-30 | 51 | 12 | 0 | 41 | 2 | 196 |
+| 30d | 2026-11-21 | 26 | 9 | 0 | 31 | 3 | 91 |
+| last60d | 2026-10-22 | 35 | 12 | 0 | 40 | 3 | 119 |
+| 90d | 2026-09-22 | 51 | 12 | 0 | 41 | 3 | 183 |
+| last180d | 2026-06-24 | 51 | 12 | 0 | 41 | 3 | 183 |
+| 360d | 2025-12-26 | 51 | 12 | 0 | 41 | 3 | 183 |
+| last720d | 2024-12-31 | 51 | 12 | 0 | 41 | 3 | 196 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for tubetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:01:54Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:29:00Z._
