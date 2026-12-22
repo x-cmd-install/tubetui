@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/polblancoo/tubetui/releases/489169119",
-  "assets_url": "https://api.github.com/repos/polblancoo/tubetui/releases/489169119/assets",
-  "upload_url": "https://uploads.github.com/repos/polblancoo/tubetui/releases/489169119/assets{?name,label}",
-  "html_url": "https://github.com/polblancoo/tubetui/releases/tag/v0.13.16",
-  "id": 489169119,
+  "url": "https://api.github.com/repos/polblancoo/tubetui/releases/491473740",
+  "assets_url": "https://api.github.com/repos/polblancoo/tubetui/releases/491473740/assets",
+  "upload_url": "https://uploads.github.com/repos/polblancoo/tubetui/releases/491473740/assets{?name,label}",
+  "html_url": "https://github.com/polblancoo/tubetui/releases/tag/v0.13.17",
+  "id": 491473740,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOVDHBo84dKCDf",
-  "tag_name": "v0.13.16",
+  "node_id": "RE_kwDOVDHBo84dS0tM",
+  "tag_name": "v0.13.17",
   "target_commitish": "main",
-  "name": "tubetui v0.13.16",
+  "name": "tubetui v0.13.17",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-19T14:47:10Z",
-  "updated_at": "2026-12-19T14:51:06Z",
-  "published_at": "2026-12-19T14:47:24Z",
+  "created_at": "2026-12-21T16:04:07Z",
+  "updated_at": "2026-12-21T16:26:35Z",
+  "published_at": "2026-12-21T16:04:22Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/906379798",
-      "id": 906379798,
-      "node_id": "RA_kwDOVDHBo842BkIW",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/916771684",
+      "id": 916771684,
+      "node_id": "RA_kwDOVDHBo842pNNk",
       "name": "tubetui-aarch64-macos.tar.gz",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 3344407,
-      "digest": "sha256:d8e8cf5e332a7805244b868229cf23576f34bae2eb1bdc83c31e4cb88b429f9b",
-      "download_count": 1,
-      "created_at": "2026-12-19T14:48:52Z",
-      "updated_at": "2026-12-19T14:48:53Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-aarch64-macos.tar.gz"
+      "size": 3344640,
+      "digest": "sha256:753369ab0861d9f0b61458ccca20c1033000ebdb929ac6a88b03572ad7acab7b",
+      "download_count": 2,
+      "created_at": "2026-12-21T16:26:34Z",
+      "updated_at": "2026-12-21T16:26:35Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui-aarch64-macos.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/906382680",
-      "id": 906382680,
-      "node_id": "RA_kwDOVDHBo842Bk1Y",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/916679447",
+      "id": 916679447,
+      "node_id": "RA_kwDOVDHBo842o2sX",
       "name": "tubetui-x86_64-linux.tar.gz",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 3972055,
-      "digest": "sha256:f64b8bd717568d1a7e4c8940feab79aa884ced585157d72867a3f5793970d4fd",
-      "download_count": 36,
-      "created_at": "2026-12-19T14:49:38Z",
-      "updated_at": "2026-12-19T14:49:39Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-x86_64-linux.tar.gz"
+      "size": 3971070,
+      "digest": "sha256:32cfbc9ce46c5b3e81568a8cd294a3813b00b9dd745b2e9e71b96fdc1d8f555a",
+      "download_count": 15,
+      "created_at": "2026-12-21T16:06:33Z",
+      "updated_at": "2026-12-21T16:07:01Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui-x86_64-linux.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/906388110",
-      "id": 906388110,
-      "node_id": "RA_kwDOVDHBo842BmKO",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/916686986",
+      "id": 916686986,
+      "node_id": "RA_kwDOVDHBo842o4iK",
       "name": "tubetui-x86_64-windows-setup.exe",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/x-msdos-program",
       "state": "uploaded",
-      "size": 4333877,
-      "digest": "sha256:69f4afe32c3389ae18a8877a6ec17a7caf03bf2d6eb7f1d6252fcce88fcfffe4",
-      "download_count": 6,
-      "created_at": "2026-12-19T14:51:05Z",
-      "updated_at": "2026-12-19T14:51:06Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-x86_64-windows-setup.exe"
+      "size": 4334694,
+      "digest": "sha256:d0aef11b06351c7873a04df5b2a398d8437ab65db9f92a1d6dbaa620a633eb7a",
+      "download_count": 1,
+      "created_at": "2026-12-21T16:08:18Z",
+      "updated_at": "2026-12-21T16:08:19Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui-x86_64-windows-setup.exe"
     },
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/906388114",
-      "id": 906388114,
-      "node_id": "RA_kwDOVDHBo842BmKS",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/916686984",
+      "id": 916686984,
+      "node_id": "RA_kwDOVDHBo842o4iI",
       "name": "tubetui-x86_64-windows.zip",
       "label": "",
       "uploader": {
@@ -173,17 +173,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 3295990,
-      "digest": "sha256:41e5b40a230d9f2591664b1e77357c9a28ba0bdf5eaec24f42c7e88e8f6cdd9c",
+      "size": 3295806,
+      "digest": "sha256:f0f0360dbbb28e57331c2a738758e11b67b1ceb210214e064fb608cf02b4102a",
       "download_count": 5,
-      "created_at": "2026-12-19T14:51:05Z",
-      "updated_at": "2026-12-19T14:51:06Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui-x86_64-windows.zip"
+      "created_at": "2026-12-21T16:08:18Z",
+      "updated_at": "2026-12-21T16:08:25Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui-x86_64-windows.zip"
     },
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/906382684",
-      "id": 906382684,
-      "node_id": "RA_kwDOVDHBo842Bk1c",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/916679448",
+      "id": 916679448,
+      "node_id": "RA_kwDOVDHBo842o2sY",
       "name": "tubetui_amd64.deb",
       "label": "",
       "uploader": {
@@ -209,15 +209,15 @@
       },
       "content_type": "application/x-debian-package",
       "state": "uploaded",
-      "size": 2665008,
-      "digest": "sha256:3bb2d446f917ed8bf1b75cb98f6d7ea512550aa1cbabcc0ebc9b420fb4370b0c",
-      "download_count": 7,
-      "created_at": "2026-12-19T14:49:38Z",
-      "updated_at": "2026-12-19T14:49:39Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.16/tubetui_amd64.deb"
+      "size": 2664484,
+      "digest": "sha256:fe38c6eb5fecd9897d28f491e49ae97e3b3ccddcbe8b78f15b71643284997aac",
+      "download_count": 2,
+      "created_at": "2026-12-21T16:06:33Z",
+      "updated_at": "2026-12-21T16:06:34Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui_amd64.deb"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/polblancoo/tubetui/tarball/v0.13.16",
-  "zipball_url": "https://api.github.com/repos/polblancoo/tubetui/zipball/v0.13.16",
-  "body": "**Full Changelog**: https://github.com/polblancoo/tubetui/compare/v0.13.15...v0.13.16"
+  "tarball_url": "https://api.github.com/repos/polblancoo/tubetui/tarball/v0.13.17",
+  "zipball_url": "https://api.github.com/repos/polblancoo/tubetui/zipball/v0.13.17",
+  "body": "**Full Changelog**: https://github.com/polblancoo/tubetui/compare/v0.13.16...v0.13.17"
 }
