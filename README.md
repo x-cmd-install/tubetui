@@ -14,14 +14,14 @@ x install tubetui
 
 ## Code insight
 
-Total: **22,312** lines of code across **49** files in the top 5 languages.
+Total: **24,223** lines of code across **52** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 21,714 | 258 | 1,480 | 43 |
+| Rust | 23,624 | 322 | 1,594 | 46 |
 | Html | 342 | 0 | 7 | 1 |
 | Sh | 140 | 11 | 10 | 1 |
-| Toml | 64 | 4 | 6 | 3 |
+| Toml | 65 | 4 | 6 | 3 |
 | Json | 46 | 0 | 0 | 1 |
 
 ## Source
@@ -32,38 +32,38 @@ Total: **22,312** lines of code across **49** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.13.17` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Latest**: `v0.13.25` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 118 · **Forks**: 12 · **Open issues**: 45 · **Contributors**: 5
+- **Stars**: 119 · **Forks**: 12 · **Open issues**: 48 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 42 · **Open issues**: 3 · **Commits**: 198
+- **Releases**: 60 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 45 · **Open issues**: 3 · **Commits**: 227
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 27 | 9 | 0 | 32 | 3 | 93 |
-| last60d | 2026-10-24 | 34 | 12 | 0 | 39 | 3 | 121 |
-| 90d | 2026-09-24 | 52 | 12 | 0 | 42 | 3 | 185 |
-| last180d | 2026-06-26 | 52 | 12 | 0 | 42 | 3 | 185 |
-| 360d | 2025-12-28 | 52 | 12 | 0 | 42 | 3 | 185 |
-| last720d | 2025-01-02 | 52 | 12 | 0 | 42 | 3 | 198 |
+| 30d | 2026-11-24 | 35 | 9 | 0 | 35 | 3 | 122 |
+| last60d | 2026-10-25 | 42 | 12 | 0 | 42 | 3 | 150 |
+| 90d | 2026-09-25 | 60 | 12 | 0 | 45 | 3 | 214 |
+| last180d | 2026-06-27 | 60 | 12 | 0 | 45 | 3 | 214 |
+| 360d | 2025-12-29 | 60 | 12 | 0 | 45 | 3 | 214 |
+| last720d | 2025-01-03 | 60 | 12 | 0 | 45 | 3 | 227 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [tubetui-aarch64-macos.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui-aarch64-macos.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
-| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui-x86_64-linux.tar.gz) | 3.8 MiB | `native/linux/x64` |
-| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui-x86_64-windows-setup.exe) | 4.1 MiB | `native/win/x64` |
-| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui-x86_64-windows.zip) | 3.1 MiB | `native/win/x64` |
-| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.13.17/tubetui_amd64.deb) | 2.5 MiB | `runtime/deb/amd64` |
+| [tubetui-aarch64-macos.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.25/tubetui-aarch64-macos.tar.gz) | 3.5 MiB | `native/darwin/arm64` |
+| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.13.25/tubetui-x86_64-linux.tar.gz) | 4.2 MiB | `native/linux/x64` |
+| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.13.25/tubetui-x86_64-windows-setup.exe) | 4.4 MiB | `native/win/x64` |
+| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.13.25/tubetui-x86_64-windows.zip) | 3.5 MiB | `native/win/x64` |
+| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.13.25/tubetui_amd64.deb) | 2.8 MiB | `runtime/deb/amd64` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for tubetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:14:58Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:15:17Z._
