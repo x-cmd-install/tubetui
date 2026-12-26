@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/polblancoo/tubetui/releases/495877189",
-  "assets_url": "https://api.github.com/repos/polblancoo/tubetui/releases/495877189/assets",
-  "upload_url": "https://uploads.github.com/repos/polblancoo/tubetui/releases/495877189/assets{?name,label}",
-  "html_url": "https://github.com/polblancoo/tubetui/releases/tag/v0.13.26",
-  "id": 495877189,
+  "url": "https://api.github.com/repos/polblancoo/tubetui/releases/497733058",
+  "assets_url": "https://api.github.com/repos/polblancoo/tubetui/releases/497733058/assets",
+  "upload_url": "https://uploads.github.com/repos/polblancoo/tubetui/releases/497733058/assets{?name,label}",
+  "html_url": "https://github.com/polblancoo/tubetui/releases/tag/v0.13.27",
+  "id": 497733058,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOVDHBo84djnxF",
-  "tag_name": "v0.13.26",
+  "node_id": "RE_kwDOVDHBo84dqs3C",
+  "tag_name": "v0.13.27",
   "target_commitish": "main",
-  "name": "tubetui v0.13.26",
+  "name": "tubetui v0.13.27",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-24T09:15:16Z",
-  "updated_at": "2026-12-24T09:38:33Z",
-  "published_at": "2026-12-24T09:15:53Z",
+  "created_at": "2026-12-25T21:16:29Z",
+  "updated_at": "2026-12-25T21:24:00Z",
+  "published_at": "2026-12-25T21:16:44Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/933539677",
-      "id": 933539677,
-      "node_id": "RA_kwDOVDHBo843pK9d",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/942838870",
+      "id": 942838870,
+      "node_id": "RA_kwDOVDHBo844MpRW",
       "name": "tubetui-aarch64-macos.tar.gz",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 3705981,
-      "digest": "sha256:a4e9339f1be536b6a39d80ef945ab0713ac06a9bb2f3a58e6f4cd80128e31cfd",
+      "size": 3703969,
+      "digest": "sha256:f52f95453a1bd9460b45c26139563b6d8c7ee69a6ffdaaf944d69dd16871724d",
       "download_count": 0,
-      "created_at": "2026-12-24T09:23:20Z",
-      "updated_at": "2026-12-24T09:23:21Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.26/tubetui-aarch64-macos.tar.gz"
+      "created_at": "2026-12-25T21:23:59Z",
+      "updated_at": "2026-12-25T21:24:00Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.27/tubetui-aarch64-macos.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/933520226",
-      "id": 933520226,
-      "node_id": "RA_kwDOVDHBo843pGNi",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/942819745",
+      "id": 942819745,
+      "node_id": "RA_kwDOVDHBo844Mkmh",
       "name": "tubetui-x86_64-linux.tar.gz",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 4420387,
-      "digest": "sha256:f8e3714095b50c729cef3355229fb0513ed719a212fd0e0b15b0241de0a5ddef",
-      "download_count": 25,
-      "created_at": "2026-12-24T09:19:01Z",
-      "updated_at": "2026-12-24T09:19:01Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.26/tubetui-x86_64-linux.tar.gz"
+      "size": 4391686,
+      "digest": "sha256:2f6d766c0ca9f9c2b5775c5261267ae4ffaa7b3215b4d5592dc11dc755da69d0",
+      "download_count": 1,
+      "created_at": "2026-12-25T21:19:12Z",
+      "updated_at": "2026-12-25T21:19:21Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.27/tubetui-x86_64-linux.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/933525928",
-      "id": 933525928,
-      "node_id": "RA_kwDOVDHBo843pHmo",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/942825034",
+      "id": 942825034,
+      "node_id": "RA_kwDOVDHBo844Ml5K",
       "name": "tubetui-x86_64-windows-setup.exe",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/x-msdos-program",
       "state": "uploaded",
-      "size": 4595478,
-      "digest": "sha256:2efb62e81a6c0f80545a692d13926ab5ce4950bb75415cf232d9113d992192ab",
-      "download_count": 5,
-      "created_at": "2026-12-24T09:20:09Z",
-      "updated_at": "2026-12-24T09:20:17Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.26/tubetui-x86_64-windows-setup.exe"
+      "size": 4560144,
+      "digest": "sha256:1bb5f48f2275bab9a6f09ffc2a93a5925aa75e5bcfda00ab7193f7f7e05f23c3",
+      "download_count": 1,
+      "created_at": "2026-12-25T21:20:37Z",
+      "updated_at": "2026-12-25T21:20:39Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.27/tubetui-x86_64-windows-setup.exe"
     },
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/933525931",
-      "id": 933525931,
-      "node_id": "RA_kwDOVDHBo843pHmr",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/942825043",
+      "id": 942825043,
+      "node_id": "RA_kwDOVDHBo844Ml5T",
       "name": "tubetui-x86_64-windows.zip",
       "label": "",
       "uploader": {
@@ -173,17 +173,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 3720424,
-      "digest": "sha256:253877753ed5b8521f2a9284d18ebe98a0cdf9366600b7d08f4733fa802bf585",
-      "download_count": 1,
-      "created_at": "2026-12-24T09:20:09Z",
-      "updated_at": "2026-12-24T09:20:15Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.26/tubetui-x86_64-windows.zip"
+      "size": 3658062,
+      "digest": "sha256:4aa30db67671eeb2db52bfb0bd69d87195b684140ea0906779f34be9c6e49da1",
+      "download_count": 5,
+      "created_at": "2026-12-25T21:20:37Z",
+      "updated_at": "2026-12-25T21:20:38Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.27/tubetui-x86_64-windows.zip"
     },
     {
-      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/933520227",
-      "id": 933520227,
-      "node_id": "RA_kwDOVDHBo843pGNj",
+      "url": "https://api.github.com/repos/polblancoo/tubetui/releases/assets/942819740",
+      "id": 942819740,
+      "node_id": "RA_kwDOVDHBo844Mkmc",
       "name": "tubetui_amd64.deb",
       "label": "",
       "uploader": {
@@ -209,16 +209,15 @@
       },
       "content_type": "application/x-debian-package",
       "state": "uploaded",
-      "size": 2945068,
-      "digest": "sha256:ba26c178afcceee4b418402f6b79b95ab0bb9998a9ad1d6cc4511507b6833fe6",
-      "download_count": 5,
-      "created_at": "2026-12-24T09:19:01Z",
-      "updated_at": "2026-12-24T09:19:01Z",
-      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.26/tubetui_amd64.deb"
+      "size": 2929584,
+      "digest": "sha256:9c84fd9a8ef6bf0a69ea4ea9288ef1ae13b227cc258f36dd935b1e6d98aca634",
+      "download_count": 3,
+      "created_at": "2026-12-25T21:19:12Z",
+      "updated_at": "2026-12-25T21:19:16Z",
+      "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.13.27/tubetui_amd64.deb"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/polblancoo/tubetui/tarball/v0.13.26",
-  "zipball_url": "https://api.github.com/repos/polblancoo/tubetui/zipball/v0.13.26",
-  "body": "- Views now show in the video search and in a channel's video lists (they were dropped before). Thanks @Ignatius18652 for #61 and #62.\n- A channel's playlists show how many videos each one has.\n- `Shift+Y` in a list copies the link of the selected video, playlist or channel (#60). Inside a video it still copies the link at the current second.\n\n**Full Changelog**: https://github.com/polblancoo/tubetui/compare/v0.13.25...v0.13.26\n",
-  "mentions_count": 1
+  "tarball_url": "https://api.github.com/repos/polblancoo/tubetui/tarball/v0.13.27",
+  "zipball_url": "https://api.github.com/repos/polblancoo/tubetui/zipball/v0.13.27",
+  "body": "**Full Changelog**: https://github.com/polblancoo/tubetui/compare/v0.13.26...v0.13.27"
 }
