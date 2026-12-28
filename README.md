@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-YouTube and your local videos & music in the terminal (Rust + ratatui + mpv): tabs, video embedded in kitty, subscriptions, playlists, history with resume, downloads, SponsorBlock, chapters, comments, browser login.
+YouTube, your local videos & music and P2P (eD2k) downloads in the terminal (Rust + ratatui + mpv): tabs, video embedded in kitty, subscriptions, playlists, history with resume, downloads, SponsorBlock, comments, managed aMule daemon.
 
 [![x-cmd/install — tubetui Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/tubetui.svg)](https://x-cmd.com/install/tubetui)
 
@@ -14,12 +14,12 @@ x install tubetui
 
 ## Code insight
 
-Total: **25,843** lines of code across **53** files in the top 5 languages.
+Total: **26,400** lines of code across **84** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 25,235 | 348 | 1,688 | 47 |
-| Html | 348 | 0 | 7 | 1 |
+| Rust | 25,789 | 364 | 1,787 | 78 |
+| Html | 351 | 0 | 7 | 1 |
 | Sh | 140 | 11 | 10 | 1 |
 | Toml | 68 | 4 | 6 | 3 |
 | Json | 46 | 0 | 0 | 1 |
@@ -32,9 +32,9 @@ Total: **25,843** lines of code across **53** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.14.0` (2026-12-26)
-- **Last commit**: 2026-12-26
-- **Assets in release**: 4
+- **Latest**: `v0.14.4` (2026-12-27)
+- **Last commit**: 2026-12-27
+- **Assets in release**: 5
 
 ## Popularity
 
@@ -42,27 +42,28 @@ Total: **25,843** lines of code across **53** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 48 · **Open issues**: 1 · **Commits**: 238
+- **Releases**: 67 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 48 · **Open issues**: 1 · **Commits**: 267
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 38 | 9 | 0 | 36 | 1 | 133 |
-| last60d | 2026-10-28 | 42 | 12 | 0 | 45 | 1 | 142 |
-| 90d | 2026-09-28 | 63 | 12 | 0 | 48 | 1 | 225 |
-| last180d | 2026-06-30 | 63 | 12 | 0 | 48 | 1 | 225 |
-| 360d | 2026-01-01 | 63 | 12 | 0 | 48 | 1 | 225 |
-| last720d | 2025-01-06 | 63 | 12 | 0 | 48 | 1 | 238 |
+| 30d | 2026-11-28 | 42 | 9 | 0 | 36 | 1 | 162 |
+| last60d | 2026-10-29 | 46 | 12 | 0 | 45 | 1 | 171 |
+| 90d | 2026-09-29 | 67 | 12 | 0 | 48 | 1 | 254 |
+| last180d | 2026-07-01 | 67 | 12 | 0 | 48 | 1 | 254 |
+| 360d | 2026-01-02 | 67 | 12 | 0 | 48 | 1 | 254 |
+| last720d | 2025-01-07 | 67 | 12 | 0 | 48 | 1 | 267 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.14.0/tubetui-x86_64-linux.tar.gz) | 4.3 MiB | `native/linux/x64` |
-| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.14.0/tubetui-x86_64-windows-setup.exe) | 4.4 MiB | `native/win/x64` |
-| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.14.0/tubetui-x86_64-windows.zip) | 3.6 MiB | `native/win/x64` |
-| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.14.0/tubetui_amd64.deb) | 2.9 MiB | `runtime/deb/amd64` |
+| [tubetui-aarch64-macos.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.14.4/tubetui-aarch64-macos.tar.gz) | 3.7 MiB | `native/darwin/arm64` |
+| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.14.4/tubetui-x86_64-linux.tar.gz) | 4.3 MiB | `native/linux/x64` |
+| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.14.4/tubetui-x86_64-windows-setup.exe) | 4.5 MiB | `native/win/x64` |
+| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.14.4/tubetui-x86_64-windows.zip) | 3.7 MiB | `native/win/x64` |
+| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.14.4/tubetui_amd64.deb) | 2.9 MiB | `runtime/deb/amd64` |
 
 ## Improve this data
 
@@ -73,4 +74,4 @@ Install metadata for tubetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:42:11Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:29:54Z._
