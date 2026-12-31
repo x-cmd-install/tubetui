@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4589192,
       "digest": "sha256:4b074b26f93134945ab01382d85caf6e37f48c34a4c3f7822ac1d99ebee29f46",
-      "download_count": 9,
+      "download_count": 29,
       "created_at": "2026-12-29T19:36:40Z",
       "updated_at": "2026-12-29T19:36:43Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.14.9/tubetui-x86_64-linux.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3045544,
       "digest": "sha256:d7221bfeaad1b2978b25461272da7925953f5a7f16037fabee97b2654d8c6642",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-29T19:36:40Z",
       "updated_at": "2026-12-29T19:36:41Z",
       "browser_download_url": "https://github.com/polblancoo/tubetui/releases/download/v0.14.9/tubetui_amd64.deb"
