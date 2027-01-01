@@ -14,11 +14,11 @@ x install tubetui
 
 ## Code insight
 
-Total: **26,772** lines of code across **85** files in the top 5 languages.
+Total: **26,927** lines of code across **85** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 26,156 | 373 | 1,819 | 79 |
+| Rust | 26,311 | 373 | 1,832 | 79 |
 | Html | 356 | 0 | 7 | 1 |
 | Sh | 140 | 11 | 10 | 1 |
 | Toml | 68 | 4 | 6 | 3 |
@@ -32,37 +32,38 @@ Total: **26,772** lines of code across **85** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.14.9` (2026-12-29)
-- **Last commit**: 2026-12-29
-- **Assets in release**: 4
+- **Latest**: `v0.16.0` (2026-12-31)
+- **Last commit**: 2026-12-31
+- **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 124 · **Forks**: 12 · **Open issues**: 49 · **Contributors**: 5
+- **Stars**: 127 · **Forks**: 12 · **Open issues**: 49 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 48 · **Open issues**: 1 · **Commits**: 274
+- **Releases**: 74 · **Merged PRs**: 12 · **Open PRs**: 0 · **Closed issues**: 48 · **Open issues**: 1 · **Commits**: 277
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 47 | 9 | 0 | 34 | 1 | 169 |
-| last60d | 2026-11-01 | 47 | 11 | 0 | 44 | 1 | 178 |
-| 90d | 2026-10-02 | 72 | 12 | 0 | 48 | 1 | 261 |
-| last180d | 2026-07-04 | 72 | 12 | 0 | 48 | 1 | 261 |
-| 360d | 2026-01-05 | 72 | 12 | 0 | 48 | 1 | 261 |
-| last720d | 2025-01-10 | 72 | 12 | 0 | 48 | 1 | 274 |
+| 30d | 2026-12-02 | 49 | 9 | 0 | 34 | 1 | 172 |
+| last60d | 2026-11-02 | 49 | 11 | 0 | 44 | 1 | 181 |
+| 90d | 2026-10-03 | 74 | 12 | 0 | 48 | 1 | 264 |
+| last180d | 2026-07-05 | 74 | 12 | 0 | 48 | 1 | 264 |
+| 360d | 2026-01-06 | 74 | 12 | 0 | 48 | 1 | 264 |
+| last720d | 2025-01-11 | 74 | 12 | 0 | 48 | 1 | 277 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.14.9/tubetui-x86_64-linux.tar.gz) | 4.4 MiB | `native/linux/x64` |
-| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.14.9/tubetui-x86_64-windows-setup.exe) | 4.4 MiB | `native/win/x64` |
-| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.14.9/tubetui-x86_64-windows.zip) | 3.6 MiB | `native/win/x64` |
-| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.14.9/tubetui_amd64.deb) | 2.9 MiB | `runtime/deb/amd64` |
+| [tubetui-aarch64-macos.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.16.0/tubetui-aarch64-macos.tar.gz) | 3.7 MiB | `native/darwin/arm64` |
+| [tubetui-x86_64-linux.tar.gz](https://github.com/polblancoo/tubetui/releases/download/v0.16.0/tubetui-x86_64-linux.tar.gz) | 4.4 MiB | `native/linux/x64` |
+| [tubetui-x86_64-windows-setup.exe](https://github.com/polblancoo/tubetui/releases/download/v0.16.0/tubetui-x86_64-windows-setup.exe) | 4.5 MiB | `native/win/x64` |
+| [tubetui-x86_64-windows.zip](https://github.com/polblancoo/tubetui/releases/download/v0.16.0/tubetui-x86_64-windows.zip) | 3.7 MiB | `native/win/x64` |
+| [tubetui_amd64.deb](https://github.com/polblancoo/tubetui/releases/download/v0.16.0/tubetui_amd64.deb) | 2.9 MiB | `runtime/deb/amd64` |
 
 ## Improve this data
 
@@ -73,4 +74,4 @@ Install metadata for tubetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:33:50Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:46:16Z._
